@@ -21,7 +21,29 @@
   <a href="SECURITY.md">Security</a>
 </p>
 
-<!-- Add screenshots here once deployed: dashboard, feed, notice board, placements. -->
+<p align="center">
+  <img src="docs/screenshots/demo.gif" alt="CampusOS demo: signing in and moving through the dashboard, feed, events, placements and marketplace" width="900">
+</p>
+
+## Screenshots
+
+|                      Student dashboard                       |                             Admin dashboard                             |
+| :----------------------------------------------------------: | :---------------------------------------------------------------------: |
+| ![Student dashboard](docs/screenshots/dashboard-student.png) | ![Admin dashboard with analytics](docs/screenshots/dashboard-admin.png) |
+|                       **Campus feed**                        |                            **Notice board**                             |
+|     ![Campus feed with polls](docs/screenshots/feed.png)     |              ![Notice board](docs/screenshots/notices.png)              |
+|                          **Events**                          |                             **Placements**                              |
+|       ![Events with RSVP](docs/screenshots/events.png)       |                ![Placements](docs/screenshots/jobs.png)                 |
+|                       **Marketplace**                        |                          **People directory**                           |
+|   ![Student marketplace](docs/screenshots/marketplace.png)   |            ![People directory](docs/screenshots/people.png)             |
+
+<details>
+<summary>More: landing page and study groups</summary>
+
+![Landing page](docs/screenshots/landing.png)
+![Study groups](docs/screenshots/groups.png)
+
+</details>
 
 ## Quick start
 
