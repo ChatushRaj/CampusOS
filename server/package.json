@@ -4,7 +4,7 @@
   "private": true,
   "description": "CampusOS API server",
   "author": "Chatush Raj",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",

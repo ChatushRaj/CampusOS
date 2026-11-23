@@ -2,6 +2,8 @@
 
 Thanks for taking a look at CampusOS.
 
+> **Licence:** this project is _not_ open source — see [LICENSE](LICENSE). Issues and suggestions are welcome; by submitting a pull request you agree that the copyright holder may use your contribution under this project's terms.
+
 ## Getting set up
 
 You need Node.js 20 or newer and MySQL 8 or newer (MariaDB 10.6+ works too).

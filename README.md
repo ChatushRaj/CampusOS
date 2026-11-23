@@ -7,7 +7,7 @@
 
 <p align="center">
   <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ChatushRaj/campusos/ci.yml?branch=main&label=CI">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-All%20rights%20reserved-red">
   <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D20-brightgreen">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-8-4479A1">
@@ -454,4 +454,6 @@ Deliberate, and listed rather than hidden:
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE).
+Copyright © 2026 Chatush Raj Thotamsetty. **All rights reserved.**
+
+This code is published for viewing and evaluation only. It may not be copied, reused, modified or redistributed, in whole or in part, without written permission. See [LICENSE](LICENSE) for the full terms.

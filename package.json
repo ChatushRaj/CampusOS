@@ -4,7 +4,7 @@
   "private": true,
   "description": "CampusOS \u2014 a unified community and administration platform for university campuses.",
   "author": "Chatush Raj",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "workspaces": [
     "server",
     "web"
