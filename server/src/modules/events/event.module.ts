@@ -19,7 +19,7 @@ const eventBase = z.object({
   title: z.string().trim().min(4, 'Give the event a title').max(160),
   description: z.string().trim().max(5000).optional(),
   category: z.enum(EVENT_CATEGORIES).default('other'),
-  startsAt: z.coerce.date({ invalid_type_error: 'Choose a start date and time' }),
+  startsAt: z.coerce.date({ error: 'Choose a start date and time' }),
   endsAt: z.coerce.date().nullish(),
   venue: z.string().trim().min(2, 'Where is it happening?').max(160),
   registrationUrl: z.string().url('Enter a valid link').nullish().or(z.literal('')),

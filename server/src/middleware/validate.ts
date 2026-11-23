@@ -16,7 +16,7 @@ export const validate =
   (schemas: Schemas): RequestHandler =>
   (req, _res, next) => {
     try {
-      if (schemas.params) req.params = schemas.params.parse(req.params);
+      if (schemas.params) req.params = schemas.params.parse(req.params) as typeof req.params;
       if (schemas.query) {
         // `req.query` is a getter in newer Express, so it is redefined rather than assigned.
         // `configurable` must stay true or a second validate() on the same request would throw.

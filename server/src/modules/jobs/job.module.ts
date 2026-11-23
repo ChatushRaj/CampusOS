@@ -19,7 +19,7 @@ const jobBase = z.object({
   company: z.string().trim().min(2, 'Enter the company name').max(120),
   companyAbout: z.string().trim().max(2000).optional(),
   description: z.string().trim().min(20, 'Describe the role in at least 20 characters').max(8000),
-  type: z.enum(JOB_TYPES, { errorMap: () => ({ message: 'Choose a role type' }) }),
+  type: z.enum(JOB_TYPES, { error: 'Choose a role type' }),
   mode: z.enum(WORK_MODES).default('on-site'),
   location: z.string().trim().min(2, 'Enter a location').max(120),
   skills: z
@@ -34,7 +34,7 @@ const jobBase = z.object({
   stipendMax: z.coerce.number().min(0).nullish(),
   durationMonths: z.coerce.number().int().min(0).nullish(),
   startsOn: z.coerce.date().nullish(),
-  applyBy: z.coerce.date({ invalid_type_error: 'Choose an application deadline' }),
+  applyBy: z.coerce.date({ error: 'Choose an application deadline' }),
   applyUrl: z.string().url('Enter a valid link').nullish().or(z.literal('')),
 });
 
