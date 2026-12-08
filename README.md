@@ -25,6 +25,10 @@
   <img src="docs/screenshots/demo.gif" alt="CampusOS demo: signing in and moving through the dashboard, feed, events, placements and marketplace" width="900">
 </p>
 
+## ▶ Demo video (22 s)
+
+[▶ Watch the 22-second demo](docs/demo.mp4)
+
 ## Screenshots
 
 |                      Student dashboard                       |                             Admin dashboard                             |
