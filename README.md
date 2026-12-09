@@ -25,9 +25,9 @@
   <img src="docs/screenshots/demo.gif" alt="CampusOS demo: signing in and moving through the dashboard, feed, events, placements and marketplace" width="900">
 </p>
 
-## ▶ Demo video (22 s)
+## ▶ Walkthrough video (1 min 44 s)
 
-[▶ Watch the 22-second demo](docs/demo.mp4)
+[**Watch the walkthrough**](docs/walkthrough.mp4), recorded from the running app against MySQL with the seed data. A student votes in a poll, publishes a post, RSVPs to an event, applies for a placement and browses the marketplace; then the admin dashboard and the reports queue.
 
 ## Screenshots
 
